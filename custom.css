@@ -67,3 +67,76 @@
     max-height: 360px !important;
     overflow-y: auto;
 }
+
+/* Collection work titles */
+.nexmoe-collection-preview > summary {
+    cursor: pointer;
+    width: fit-content;
+}
+
+.nexmoe-collection-preview-content {
+    overflow: hidden;
+}
+
+.nexmoe-collection-preview-panel {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-radius: 16px;
+    background-color: #253945;
+    padding: 12px clamp(16px, 3vw, 28px);
+}
+
+.nexmoe-collection-preview-panel > img {
+    position: absolute;
+    bottom: -12%;
+    left: 0;
+    z-index: -1;
+    width: 135%;
+    max-width: none;
+    height: 140%;
+    object-fit: cover;
+    object-position: left bottom;
+    filter: brightness(.64);
+    pointer-events: none;
+}
+
+.nexmoe-collection-preview-panel > ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: #fff;
+    font-size: clamp(1rem, 1.55vw, 1.55rem);
+    font-weight: 700;
+    line-height: 1.35;
+    -webkit-text-stroke: 1.5px #111;
+    paint-order: stroke fill;
+}
+
+.nexmoe-collection-preview-panel li {
+    padding-block: .32em;
+    break-inside: avoid;
+    overflow-wrap: anywhere;
+}
+
+.nexmoe-collection-preview[open] > summary {
+    margin-bottom: 8px;
+}
+
+@media (min-width: 768px) {
+    .nexmoe-collection-preview-panel > ul {
+        column-count: 2;
+        column-gap: 2rem;
+    }
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .nexmoe-collection-preview > summary:not(:focus) {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+}

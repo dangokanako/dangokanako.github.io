@@ -165,7 +165,7 @@
             heart.style.cssText =
                 "position: fixed; font-size: " +
                 fontSize +
-                "px; cursor: default; left: -100%;";
+                "px; pointer-events: none; cursor: default; left: -100%;";
 
             var x = event.clientX - fontSize / 2;
             var y = event.clientY - fontSize;
@@ -189,7 +189,7 @@
                     heart.style.cssText =
                         "position: fixed; font-size: " +
                         fontSize +
-                        "px; cursor: default; color: " +
+                        "px; pointer-events: none; cursor: default; color: " +
                         c +
                         "; left: " +
                         x +
