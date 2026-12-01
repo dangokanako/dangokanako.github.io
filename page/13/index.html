@@ -24,13 +24,13 @@
 <link rel="stylesheet" href="/lib/mdui_043tiny/mdui.css">
 
 
-    <link rel="stylesheet" href="/lib/iconfont/iconfont.css?v=1796133178809">
+    <link rel="stylesheet" href="/lib/iconfont/iconfont.css?v=1796135840753">
     
-    <link rel="stylesheet" href="/css/style.css?v=1796133178809">
+    <link rel="stylesheet" href="/css/style.css?v=1796135840753">
 
     
         
-            <link rel="stylesheet" href="/custom.css?v=1796133178809">
+            <link rel="stylesheet" href="/custom.css?v=1796135840753">
         
     
 
@@ -39,7 +39,7 @@
 <script src="/lib/fancybox/fancybox.umd.js" async></script>
 
 
-    <script async src="/js/app.js?v=1796133178809"></script>
+    <script async src="/js/app.js?v=1796135840753"></script>
     
      
 
@@ -135,6 +135,17 @@
         
     </div>
     <aside id="nexmoe-sidebar">
+        
+            
+            <div class="nexmoe-widget-wrap">
+    <div class="nexmoe-widget nexmoe-search">
+        <button class="nexmoe-search-trigger" type="button" aria-haspopup="dialog" aria-controls="nexmoe-search-space">
+            <span class="nexmoe-search-icon" aria-hidden="true"></span>
+            搜索文章
+        </button>
+    </div>
+</div>
+
         
             
             <div class="nexmoe-widget-wrap cursor-toggle-widget">
@@ -1370,22 +1381,23 @@
                             </div>
                         </div>
                 </div>
-                <div id="nexmoe-search-space">
-	<div class="search-container">
-		<div class="search-header">
-			<div class="search-input-container">
-				<input
-					class="search-input"
-					type="text"
-					placeholder="搜索"
-					oninput="sinput();"
-				/>
-			</div>
-			<a class="search-close" onclick="sclose();">×</a>
-		</div>
-		<div class="search-body"></div>
-	</div>
-</div>
+                <dialog id="nexmoe-search-space" class="nexmoe-local-search" aria-label="站内搜索" data-index-url="/content.json">
+    <div class="search-container">
+        <div class="search-header">
+            <div class="search-input-container">
+                <input class="search-input" type="search" aria-label="搜索文章" placeholder="输入标题、作品名或正文关键词" autocomplete="off" autofocus>
+            </div>
+            <form method="dialog">
+                <button class="search-close" type="submit" aria-label="关闭搜索">×</button>
+            </form>
+        </div>
+        <div class="search-body">
+            <p class="search-status" role="status"></p>
+            <ul class="search-results" aria-label="搜索结果"></ul>
+        </div>
+    </div>
+</dialog>
+<script defer src="/js/nexmoe-search.js"></script>
 
 
                     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2058306854838448" crossorigin="anonymous"></script>
