@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>表情包</title>
+  <link rel="icon" href="./images/base/favicon2.jpg">
+  <link rel="stylesheet" href="./stickers/stickers.css">
+  <script type="module" src="./stickers/stickers.js"></script>
+</head>
+<body>
+  <main>
+    <div class="toolbar">
+      <nav class="packs" aria-label="表情系列">
+        <a href="#musume" data-pack="musume" data-credit="bangumi">Bangumi 娘</a>
+        <a href="#blake" data-pack="blake" data-credit="bangumi">Blake 娘</a>
+        <a href="#lucky-star" data-pack="lucky-star">幸运星</a>
+        <a href="#exusiai" data-pack="exusiai" data-credit="exusiai">能天使</a>
+      </nav>
+      <label class="columns" hidden>
+        每行数量
+        <select id="columns">
+          <option value="auto">自动</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="categories" role="group" aria-label="表情分类" hidden>
+      <button type="button" data-category="" aria-pressed="true">全部</button>
+      <button type="button" data-category="情绪反应" aria-pressed="false">情绪反应</button>
+      <button type="button" data-category="动作道具" aria-pressed="false">动作道具</button>
+      <button type="button" data-category="日常状态" aria-pressed="false">日常状态</button>
+      <button type="button" data-category="提示反馈" aria-pressed="false">提示反馈</button>
+    </div>
+
+    <div id="grid"></div>
+    <noscript>请启用 JavaScript 后查看和复制表情。</noscript>
+
+    <footer hidden>
+      <span data-credit="bangumi" hidden>表情绘制 <a href="https://bangumi.tv/user/catfish">貓魚</a> · <a href="https://bangumi.tv/group/topic/456009">Bangumi</a></span>
+      <span data-credit="exusiai" hidden>表情绘制 pid147993648</span>
+    </footer>
+  </main>
+  <div id="status" role="status"></div>
+</body>
+</html>

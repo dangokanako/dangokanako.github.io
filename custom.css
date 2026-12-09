@@ -147,12 +147,15 @@
     align-items: center;
     gap: 8px;
     width: 100%;
+    min-height: 39px;
     padding: 10px 14px;
     border: 1px solid #e0e4ea;
     border-radius: 12px;
     background: #f7f8fa;
-    color: inherit;
+    color: #606266;
     font: inherit;
+    font-size: 13px;
+    line-height: 1;
     text-align: left;
     cursor: pointer;
 }
